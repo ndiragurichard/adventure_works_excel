@@ -8,7 +8,7 @@ A fully interactive Excel dashboard built to analyze **Adventure Works sales per
 
 ### **1️⃣ Main Performance Dashboard**
 👉 **View Dashboard**  
-[Click here to open the Main Dashboard](Dashboard\Advenure_works(AutoRecovered).xlsm)
+[Click here to open the Main Dashboard](Dashboard/Advenure_works(AutoRecovered).xlsm)
 
 👉 **Screenshot Preview**  
 ![Main Dashboard](images/timeline.png)
@@ -17,7 +17,7 @@ A fully interactive Excel dashboard built to analyze **Adventure Works sales per
 
 ### **2️⃣ Date & Time Intelligence Dashboard**
 👉 **View Dashboard**  
-[Click here to open the Date/Time Dashboard](Dashboard\Advenure_works(AutoRecovered).xlsm)
+[Click here to open the Date/Time Dashboard](Dashboard/Advenure_works(AutoRecovered).xlsm)
 
 👉 **Screenshot Preview**  
 ![Date Time Dashboard](images/detail.png)
